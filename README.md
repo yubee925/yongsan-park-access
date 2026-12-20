@@ -1,6 +1,6 @@
 # 용산구 행정동별 공원 공급·접근성 진단
 
-**과목** 도시빅데이터분석 (2026-2) · **형태** 개인 학기프로젝트 · 🖼️ [project-plan.png](project-plan.png) (계획서) · 📄 [midterm-report.pdf](midterm-report.pdf) · 📄 [final-report.pdf](final-report.pdf) (최종보고서) · 💻 분석 코드·지도 포함
+**과목** 도시빅데이터분석 (2026-2) · **형태** 개인 학기프로젝트 · 📄 [project-plan.pdf](project-plan.pdf) (계획서) · 📄 [midterm-report.pdf](midterm-report.pdf) · 📄 [final-report.pdf](final-report.pdf) (최종보고서) · 💻 분석 코드·지도 포함
 
 ## 계획서
 
