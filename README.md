@@ -1,6 +1,10 @@
 # 용산구 행정동별 공원 공급·접근성 진단
 
-**과목** 도시빅데이터분석 (2026-2) · **형태** 개인 학기프로젝트 · 📄 [midterm-report.pdf](midterm-report.pdf) · 📄 [final-report.pdf](final-report.pdf) (최종보고서) · 💻 분석 코드·지도 포함
+**과목** 도시빅데이터분석 (2026-2) · **형태** 개인 학기프로젝트 · 🖼️ [project-plan.png](project-plan.png) (계획서) · 📄 [midterm-report.pdf](midterm-report.pdf) · 📄 [final-report.pdf](final-report.pdf) (최종보고서) · 💻 분석 코드·지도 포함
+
+## 계획서
+
+<img src="project-plan.png" width="100%">
 
 ## 문제의식
 서울시민 1인당 공원면적은 16.2㎡지만, 걸어서 갈 수 있는 생활권 공원은 5.7㎡뿐이다. 초고령사회 진입으로 이동 반경이 좁은 고령자가 늘면서 **가까운 공원**이 더 중요해졌다. 용산어린이정원이 2025년 12월 30일 예약 없이 전면 개방됐지만, 정해진 출입구로만 드나들 수 있어 주변 동의 공원 부족이 실제로 풀렸는지는 따로 확인이 필요하다.
